@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Desna</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Portofolio Desna</h1>
+    <nav>
+      <ul>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tentang">
+      <h2>Tentang Saya</h2>
+      <article>
+        <p>Halo! Saya Desna Nugraha, seorang mahasiswa yang tertarik dengan dunia pemrograman web dan desain antarmuka pengguna.</p>
+      </article>
+    </section>
+
+    <section id="proyek">
+      <h2>Proyek Saya</h2>
+      <div class="grid-container">
+        <div class="card">
+          <h3>Website Musik</h3>
+          <p>Sebuah website interaktif untuk mendengarkan musik favorit.</p>
+        </div>
+        <div class="card">
+          <h3>Game Mini</h3>
+          <p>Permainan sederhana berbasis JavaScript untuk melatih logika.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <h2>Hubungi Saya</h2>
+      <form id="formKontak">
+        <label>Nama:</label>
+        <input type="text" id="nama" placeholder="Masukkan nama Anda">
+
+        <label>Pesan:</label>
+        <textarea id="pesan" placeholder="Tulis pesan di sini"></textarea>
+
+        <button type="button" onclick="kirimPesan()">Kirim</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Desna Nugraha</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
